@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Fresh Food Recipes</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@500;600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <!-- CSS LINK (FIXED) -->
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="canvas">
+
+    <!-- NAVBAR -->
+    <nav class="navbar">
+      <div class="logo">
+        <div class="logo-mark">🥗</div>
+        <div class="logo-text">
+          <span class="brand-main">Recipe Garden</span>
+          <span class="brand-sub">Recipe Book</span>
+        </div>
+      </div>
+
+      <ul class="nav-links">
+        <li><a href="#" class="active">Home</a></li>
+        <li><a href="#recipes">Recipes</a></li>
+        <li><a href="#">About</a></li>
+        <li><a href="#">Stories</a></li>
+        <li><a href="#">Contact</a></li>
+      </ul>
+
+      <button class="signin-btn">Sign in</button>
+    </nav>
+
+    <!-- HERO -->
+    <section class="hero">
+      <div class="hero-content">
+        <div class="kicker">Fresh & Organic</div>
+        <h1>Fresh Food Recipes</h1>
+        <p class="sub">
+          Simple, seasonal dishes made with real ingredients. Discover new ideas for everyday
+          cooking with fresh herbs, crisp vegetables and bright citrus.
+        </p>
+        <button class="btn" onclick="document.getElementById('add-recipe').scrollIntoView({behavior:'smooth'})">
+          Browse recipes
+        </button>
+      </div>
+    </section>
+
+    <!-- ADD RECIPE -->
+  <section class="add-recipe">
+
+    <div class="card">
+      <h1>Add New Recipe</h1>
+      <p>Enter recipe details below</p>
+
+      <form id="recipeForm">
+
+        <input type="text" id="recipeName" placeholder="Recipe Name" required>
+
+        <!-- INGREDIENTS -->
+        <div class="tags-box" id="ingredientsBox">
+          <input type="text" id="ingredientInput" placeholder="Type ingredient & press Enter">
+        </div>
+
+        <!-- STEPS -->
+        <div id="stepsBox"></div>
+        <button type="button" id="addStepBtn">+ Add Step</button>
+
+        <!-- IMAGE -->
+        <div class="upload-box" id="uploadBox">
+          Click to upload image
+          <input type="file" id="recipeImage" hidden>
+          <img id="preview">
+        </div>
+
+        <button type="submit" class="save-btn">Save Recipe</button>
+
+      </form>
+    </div>
+
+  </section>
+
+</div>
+
+
+  <!-- JS (baad me add hoga) -->
+<script src="script.js" defer></script>
+
+</body>
+</html>

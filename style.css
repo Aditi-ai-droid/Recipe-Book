@@ -1,0 +1,272 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+body{
+  min-height:100vh;
+  background:#415343;
+  display:flex;
+  justify-content:center;
+  align-items:flex-start;
+  padding:32px 12px;
+  font-family:"Poppins",sans-serif;
+}
+
+/* MAIN WHITE CARD */
+.canvas{
+  width:1200px;
+  max-width:100%;
+  border-radius:26px;
+  overflow:hidden;
+  box-shadow:0 26px 70px rgba(0,0,0,0.18);
+  background:#faf7f0;
+  display:flex;
+  flex-direction:column;
+}
+
+/* ========== NAVBAR ========== */
+.navbar{
+  width:100%;
+  padding:24px 30px;
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+  position:relative;
+  z-index:10;
+}
+
+.logo{
+  display:flex;
+  align-items:center;
+  gap:12px;
+}
+
+.logo-mark{
+  width:38px;
+  height:38px;
+  border-radius:50%;
+  background:#2f3f2e;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  font-size:20px;
+  color:#faf7f0;
+  box-shadow:0 4px 12px rgba(0,0,0,0.15);
+}
+
+.logo-text{
+  display:flex;
+  flex-direction:column;
+  line-height:1.1;
+}
+
+.brand-main{
+  font-family:"Playfair Display",serif;
+  font-size:22px;
+  font-weight:700;
+  color:#2f3f2e;
+  letter-spacing:0.03em;
+}
+
+.brand-sub{
+  font-size:11px;
+  text-transform:uppercase;
+  color:#8b8f80;
+  letter-spacing:0.20em;
+  margin-top:2px;
+}
+
+.nav-links{
+  list-style:none;
+  display:flex;
+  gap:48px;
+}
+
+.nav-links li a{
+  text-decoration:none;
+  font-size:14px;
+  color:#586457;
+  font-weight:500;
+}
+
+.nav-links li a:hover,
+.nav-links li a.active{
+  color:#2f3f2e;
+  border-bottom:2px solid #2f3f2e;
+  padding-bottom:4px;
+}
+
+.signin-btn{
+  padding:8px 22px;
+  background:#fff;
+  border:1px solid #aab7a3;
+  border-radius:24px;
+  font-size:14px;
+  color:#2f3f2e;
+  cursor:pointer;
+}
+
+/* ========== HERO ========== */
+.hero{
+  position:relative;
+  min-height:550px;
+  padding:40px 70px 60px;
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  justify-content:center;
+  text-align:center;
+  background-image:url("Home.png");
+  background-size:cover;
+  background-position:center;
+  background-repeat:no-repeat;
+}
+
+/* HERO FADE FIX (IMPORTANT) */
+.hero::after{
+  content:"";
+  position:absolute;
+  left:0;
+  right:0;
+  bottom:0;
+  height:60px;              /* pehle 90px tha */
+  background:linear-gradient(
+    to bottom,
+    rgba(250,247,240,0),
+    #faf7f0
+  );
+}
+
+.hero-content{
+  position:relative;
+  z-index:1;
+  max-width:640px;
+}
+
+.kicker{
+  font-size:12px;
+  text-transform:uppercase;
+  letter-spacing:.24em;
+  color:#a0a693;
+  margin-bottom:12px;
+}
+
+h1{
+  font-family:"Playfair Display",serif;
+  font-size:54px;
+  letter-spacing:.06em;
+  color:#36482f;
+  margin-bottom:14px;
+}
+
+.sub{
+  font-size:13px;
+  color:#949986;
+  line-height:1.6;
+  margin-bottom:26px;
+}
+
+.btn{
+  display:inline-block;
+  padding:11px 34px;
+  border-radius:999px;
+  border:none;
+  background:#405c34;
+  color:#faf7f0;
+  font-size:13px;
+  font-weight:500;
+  text-transform:uppercase;
+  letter-spacing:.16em;
+  cursor:pointer;
+  box-shadow:0 14px 26px rgba(64,92,52,0.28);
+}
+
+/* ========== ADD RECIPE SECTION ========== */
+
+
+/* CARD */
+.card{
+  background:white;
+  padding:30px;
+  border-radius:20px;
+  box-shadow:0 20px 40px rgba(0,0,0,0.2);
+}
+
+.card h1{
+  font-family:"Playfair Display",serif;
+  margin-bottom:5px;
+}
+
+.card p{
+  margin-bottom:20px;
+  color:#555;
+}
+
+/* FORM */
+form{
+  display:flex;
+  flex-direction:column;
+  gap:15px;
+}
+
+input{
+  padding:12px;
+  border-radius:10px;
+  border:1px solid #ccc;
+}
+
+/* TAGS */
+.tags-box{
+  display:flex;
+  flex-wrap:wrap;
+  gap:8px;
+  padding:10px;
+  border:1px solid #ccc;
+  border-radius:10px;
+}
+
+.tag{
+  background:#405c34;
+  color:white;
+  padding:5px 12px;
+  border-radius:20px;
+  font-size:12px;
+}
+
+/* STEPS */
+#stepsBox input{
+  margin-top:5px;
+}
+
+/* BUTTONS */
+button{
+  padding:12px;
+  border:none;
+  border-radius:20px;
+  cursor:pointer;
+}
+
+#addStepBtn{
+  background:#ddd;
+}
+
+.save-btn{
+  background:#405c34;
+  color:white;
+}
+
+/* UPLOAD */
+.upload-box{
+  padding:20px;
+  border:2px dashed #aaa;
+  text-align:center;
+  cursor:pointer;
+}
+
+.upload-box img{
+  max-width:100%;
+  margin-top:10px;
+  display:none;
+}
